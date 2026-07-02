@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import { cfImageUrl, CF_IMAGES } from '../config/site';
+
+const marketStats = (await getCollection('market-stats')).sort((a, b) => a.data.order - b.data.order);
+const marketImage = cfImageUrl(CF_IMAGES.marketImageId);
+---
+
+<section id="az-film" class="max-w-6xl mx-auto px-6 py-20">
+  <div class="grid lg:grid-cols-12 gap-x-16 gap-y-12 items-center">
+    <div class="lg:col-span-7 relative">
+      <div class="relative rounded-3xl overflow-hidden cinematic-shadow border border-white/10">
+        <img
+          src={marketImage}
+          alt="Diverse Arizona film crew and actors on set at golden hour in the desert"
+          class="w-full h-auto object-cover"
+          width="1200"
+          height="800"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-8">
+          <div class="text-xs uppercase tracking-[3px] text-amber-400 font-semibold mb-1">PHOENIX FILM OFFICE • 2025</div>
+          <div class="text-white text-2xl font-semibold tracking-tight">$21.5 Million+ in local economic impact</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5">
+      <div class="uppercase text-xs tracking-[2.5px] text-amber-400 font-semibold mb-3">THE MARKET IS HEATING UP</div>
+      <h2 class="section-header leading-none mb-6">Arizona is becoming a major film destination</h2>
+
+      <div class="space-y-6 text-lg">
+        {marketStats.map((stat) => (
+          <div class="flex gap-4">
+            <div class="mt-1.5 text-emerald-400"><i class="fa-solid fa-check-circle"></i></div>
+            <div>
+              <span class="font-semibold">{stat.data.value}</span>
+              {stat.data.label !== stat.data.value && (
+                <> — {stat.data.label}</>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-8 text-sm text-zinc-400">
+        Sources: Phoenix Film Office (2025 data), Arizona Commerce Authority Motion Picture Production Program.
+      </div>
+    </div>
+  </div>
+</section>

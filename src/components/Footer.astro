@@ -1,0 +1,86 @@
+---
+import { ACQUISITION_MAILTO, SITE } from '../config/site';
+---
+
+<footer class="bg-black py-12 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Sophisticated Domain Acquisition CTA -->
+    <div class="relative overflow-hidden rounded-3xl border border-amber-500/25 bg-gradient-to-br from-zinc-900 via-black to-amber-500/10 p-8 sm:p-12 mb-12">
+      <div
+        class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"
+        aria-hidden="true"
+      ></div>
+      <div
+        class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-amber-600/10 blur-3xl pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative z-10 grid lg:grid-cols-[1.2fr_0.8fr] gap-10 items-center">
+        <div>
+          <p class="text-xs uppercase tracking-[3px] text-amber-400 font-extrabold mb-4">Domain Available for Acquisition</p>
+          <h2 class="font-display text-3xl sm:text-4xl tracking-tight mb-4 text-white">
+            moviemeaz.com — Arizona's Definitive Film Industry Domain
+          </h2>
+          <p class="text-zinc-400 max-w-xl leading-relaxed">
+            Positioned at the intersection of Arizona film production, talent branding, and premium local SEO,
+            this domain is a rare strategic asset. Serious buyers may inquire for pricing, transfer logistics,
+            and escrow options.
+          </p>
+        </div>
+
+        <div class="rounded-2xl p-6 sm:p-8 border border-white/10 bg-zinc-950/90 backdrop-blur-xl">
+          <p class="text-xs uppercase tracking-[2px] text-zinc-500 font-semibold mb-2">Acquisition Contact</p>
+          <a
+            href={`mailto:${SITE.email}`}
+            class="block text-2xl sm:text-3xl font-display text-white hover:text-amber-400 transition-colors break-all"
+          >
+            {SITE.email}
+          </a>
+          <a
+            href={ACQUISITION_MAILTO}
+            class="mt-6 inline-flex w-full items-center justify-center gap-x-3 px-6 py-4 bg-gradient-to-r from-amber-500 to-amber-600 text-zinc-950 font-extrabold rounded-2xl hover:brightness-110 transition-all"
+          >
+            <span>Inquire About Acquisition</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <p class="mt-4 text-[11px] text-zinc-500 text-center tracking-wide">
+            Confidential inquiries &bull; Response within 24 hours
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Disclaimer -->
+    <p class="text-xs text-zinc-500 leading-relaxed max-w-4xl mb-10">
+      This website is for demonstration and informational purposes only. It does not constitute an offer of services,
+      a commitment to deploy, or a guarantee of outcomes. All statistics, projections, and references to specific
+      technologies are based on publicly available information as of July 2, 2026 and are subject to change.
+    </p>
+
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-y-6 text-sm border-t border-white/10 pt-8">
+      <div class="flex items-center gap-x-3">
+        <div class="flex items-center justify-center w-8 h-8 bg-white/10 rounded-xl">
+          <i class="fa-solid fa-film text-amber-400"></i>
+        </div>
+        <div>
+          <span class="font-semibold">moviemeaz.com</span>
+          <span class="text-xs text-white/40 ml-1.5">— Arizona Film Domain</span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-x-8 gap-y-2 text-zinc-400">
+        <a href="#why" class="hover:text-white transition">Why This Domain</a>
+        <a href={ACQUISITION_MAILTO} class="hover:text-white transition">Inquire to Purchase</a>
+      </div>
+    </div>
+
+    <div class="mt-6 flex flex-col md:flex-row md:items-center justify-between text-xs text-zinc-500 gap-y-3">
+      <div>&copy; 2026 moviemeaz.com. All rights reserved. Premium domain asset.</div>
+      <div class="flex items-center gap-x-4">
+        <span>Escrow recommended for all transactions</span>
+        <span class="hidden md:inline">&bull;</span>
+        <span>Serious buyers only</span>
+      </div>
+    </div>
+  </div>
+</footer>

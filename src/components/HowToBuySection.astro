@@ -1,0 +1,43 @@
+---
+import { ACQUISITION_MAILTO } from '../config/site';
+---
+
+<section id="how-to-buy" class="max-w-5xl mx-auto px-6 py-20">
+  <div class="text-center mb-12">
+    <div class="text-amber-400 text-xs tracking-[2.5px] font-semibold mb-3">SIMPLE &amp; SECURE</div>
+    <h2 class="section-header">Three easy steps to ownership</h2>
+  </div>
+
+  <div class="max-w-4xl mx-auto">
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="flex items-center justify-center w-12 h-12 rounded-2xl bg-white text-zinc-950 font-bold text-2xl mb-6 shadow-inner">1</div>
+        <h4 class="font-semibold text-2xl tracking-tight mb-3">Submit Your Inquiry</h4>
+        <p class="text-zinc-400">Email us directly with your best offer and intended use. All serious inquiries are reviewed promptly.</p>
+      </div>
+
+      <div>
+        <div class="flex items-center justify-center w-12 h-12 rounded-2xl bg-white text-zinc-950 font-bold text-2xl mb-6 shadow-inner">2</div>
+        <h4 class="font-semibold text-2xl tracking-tight mb-3">Review &amp; Negotiate</h4>
+        <p class="text-zinc-400">We'll respond within 24 hours. Transparent discussion around price and terms for serious buyers who see the long-term value.</p>
+      </div>
+
+      <div>
+        <div class="flex items-center justify-center w-12 h-12 rounded-2xl bg-white text-zinc-950 font-bold text-2xl mb-6 shadow-inner">3</div>
+        <h4 class="font-semibold text-2xl tracking-tight mb-3">Secure Transfer via Escrow</h4>
+        <p class="text-zinc-400">Fast, protected transfer using trusted escrow services (Escrow.com, GoDaddy, or Afternic). Domain pushed to your registrar upon payment clearance.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-12 text-center">
+    <a
+      href={ACQUISITION_MAILTO}
+      class="inline-flex items-center justify-center gap-x-3 px-9 py-4 rounded-3xl bg-white hover:bg-amber-400 hover:text-white active:bg-zinc-100 transition-all font-semibold text-lg text-zinc-950 shadow-xl"
+    >
+      <span>Start the Conversation — Inquire Now</span>
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+    <p class="mt-4 text-xs text-zinc-500">Serious offers only. Escrow-protected transactions. Fast closing available.</p>
+  </div>
+</section>

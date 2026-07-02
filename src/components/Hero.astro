@@ -1,0 +1,67 @@
+---
+import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES } from '../config/site';
+
+const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
+---
+
+<header
+  class="cinematic-bg min-h-[100dvh] flex items-center pt-20 relative film-grain"
+  style={`background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url('${heroImage}');`}
+>
+  <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+    <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 mb-8">
+      <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+      <span class="text-sm font-medium tracking-wider">ARIZONA'S FILM INDUSTRY IS BOOMING</span>
+    </div>
+
+    <h1 class="text-7xl md:text-8xl lg:text-[5.75rem] font-extrabold tracking-tighter leading-none mb-4">
+      moviemeaz<span class="text-amber-500">.</span><span class="font-black text-6xl md:text-7xl align-super">com</span>
+    </h1>
+
+    <p class="max-w-2xl mx-auto text-2xl md:text-3xl font-medium tracking-tight text-white mb-3">
+      The perfect domain for Arizona's film industry.
+    </p>
+    <p class="max-w-xl mx-auto text-xl text-zinc-300 mb-10">
+      Short. Brandable. Keyword-rich. Built for actors, crew, producers &amp; every role in the Grand Canyon State.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href={ACQUISITION_MAILTO}
+        class="group w-full sm:w-auto inline-flex items-center justify-center gap-x-3 px-10 py-4 rounded-3xl bg-amber-500 hover:bg-amber-400 active:bg-amber-600 transition-all text-lg font-semibold text-zinc-950 shadow-xl shadow-amber-950/50"
+      >
+        <span>Make an Offer</span>
+        <i class="fa-solid fa-arrow-right group-active:translate-x-1 transition"></i>
+      </a>
+
+      <a
+        href="#why"
+        class="w-full sm:w-auto inline-flex items-center justify-center gap-x-2 px-8 py-4 rounded-3xl border border-white/30 hover:bg-white/5 font-semibold text-lg transition-all"
+      >
+        Why It's Perfect
+      </a>
+    </div>
+
+    <div class="mt-12 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm">
+      <div class="flex items-center gap-x-2 text-emerald-400">
+        <i class="fa-solid fa-check"></i>
+        <span class="font-medium">Premium .com</span>
+      </div>
+      <div class="flex items-center gap-x-2 text-emerald-400">
+        <i class="fa-solid fa-check"></i>
+        <span class="font-medium">Exact-match keywords</span>
+      </div>
+      <div class="flex items-center gap-x-2 text-emerald-400">
+        <i class="fa-solid fa-check"></i>
+        <span class="font-medium">Instant brand recognition</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hidden lg:block z-10">
+    <a href="#why" class="flex flex-col items-center text-xs tracking-[3px] text-white/60 hover:text-white transition-colors">
+      <span>SCROLL TO EXPLORE</span>
+      <i class="fa-solid fa-chevron-down mt-1.5 animate-bounce"></i>
+    </a>
+  </div>
+</header>

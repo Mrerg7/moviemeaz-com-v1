@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-200 overflow-x-hidden font-sans antialiased;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+  }
+
+  .section-header {
+    @apply text-4xl md:text-[2.75rem] leading-tight font-bold tracking-tighter;
+  }
+
+  .cinematic-bg {
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  .film-grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 3px 3px;
+    pointer-events: none;
+    z-index: 1;
+    mix-blend-mode: overlay;
+  }
+
+  .premium-card {
+    @apply transition-all duration-300;
+  }
+
+  .premium-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+
+  .value-prop {
+    @apply transition-all duration-200;
+  }
+
+  .value-prop:hover {
+    transform: translateY(-2px);
+  }
+
+  .nav-scrolled {
+    @apply bg-zinc-950/95 backdrop-blur-xl shadow-xl;
+  }
+
+  .cinematic-shadow {
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+  }
+}
