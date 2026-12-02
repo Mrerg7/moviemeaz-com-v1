@@ -1,12 +1,10 @@
 ---
-import { ACQUISITION_MAILTO, cfImageUrl, CF_IMAGES } from '../config/site';
-
-const heroImage = cfImageUrl(CF_IMAGES.heroImageId);
+import { IMAGES, ACQUISITION_MAILTO } from '../config/site';
 ---
 
 <header
   class="cinematic-bg min-h-[100dvh] flex items-center pt-20 relative film-grain"
-  style={`background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url('${heroImage}');`}
+  style={`background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url('${IMAGES.hero}');`}
 >
   <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
     <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 mb-8">

@@ -10,16 +10,12 @@ export const SITE = {
   publishedDate: '2026-07-02',
 } as const;
 
-export const CF_IMAGES = {
-  accountHash: '-sPAUAWeA405NiWJ0SNIQA',
-  heroImageId: '8b4611d5-4e7c-4d6a-7e4e-d663754a5400',
-  marketImageId: '5deb9055-6f77-4481-d72e-3ddbec022400',
+/** Project-owned imagery served from Workers Static Assets (public/images). */
+export const IMAGES = {
+  hero: '/images/hero-crew.jpg',
+  market: '/images/market-desert.jpg',
 } as const;
 
-export function cfImageUrl(imageId: string, variant = 'public'): string {
-  return `https://imagedelivery.net/${CF_IMAGES.accountHash}/${imageId}/${variant}`;
-}
-
-export const OG_IMAGE = cfImageUrl(CF_IMAGES.heroImageId);
+export const OG_IMAGE = new URL(IMAGES.hero, SITE.url).href;
 
 export const ACQUISITION_MAILTO = `mailto:${SITE.email}?subject=${encodeURIComponent('moviemeaz.com Domain Acquisition Inquiry')}&body=${encodeURIComponent('Hello,\n\nI am interested in acquiring moviemeaz.com.\n\nIntended use:\nBudget range:\n\nThank you.')}`;

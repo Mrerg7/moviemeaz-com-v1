@@ -1,9 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
-import { cfImageUrl, CF_IMAGES } from '../config/site';
+import { IMAGES } from '../config/site';
 
 const marketStats = (await getCollection('market-stats')).sort((a, b) => a.data.order - b.data.order);
-const marketImage = cfImageUrl(CF_IMAGES.marketImageId);
 ---
 
 <section id="az-film" class="max-w-6xl mx-auto px-6 py-20">
@@ -11,7 +10,7 @@ const marketImage = cfImageUrl(CF_IMAGES.marketImageId);
     <div class="lg:col-span-7 relative">
       <div class="relative rounded-3xl overflow-hidden cinematic-shadow border border-white/10">
         <img
-          src={marketImage}
+          src={IMAGES.market}
           alt="Diverse Arizona film crew and actors on set at golden hour in the desert"
           class="w-full h-auto object-cover"
           width="1200"
